@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhanudaya Canteen | Fresh & Healthy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Bhanudaya<span class="accent">Canteen</span></a>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Fuel Your Day with <span class="highlight">Freshness</span></h1>
+                <p>Delicious, healthy, and hygienic meals prepared with love for the Bhanudaya family.</p>
+                <a href="#menu" class="btn btn-primary">View Menu <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for a hero image, using a generated gradient/shape for now -->
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                    alt="Delicious Food" class="hero-img-real">
+            </div>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="accent">Menu</span></h2>
+            <p class="section-subtitle">Curated for taste and nutrition</p>
+
+            <div class="category-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+                <button class="filter-btn" data-filter="lunch">Lunch</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Snack Item 1 -->
+                <div class="menu-card" data-category="snacks">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                            alt="Samosa">
+                        <span class="price">Rs. 20</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Veg Samosa</h3>
+                        <p>Crispy pastry filled with spiced potatoes.</p>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- Lunch Item 1 -->
+                <div class="menu-card" data-category="lunch">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                            alt="Veg Chowmein">
+                        <span class="price">Rs. 60</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Veg Chowmein</h3>
+                        <p>Stir-fried noodles with fresh vegetables.</p>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- Lunch Item 2 -->
+                <div class="menu-card" data-category="lunch">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                            alt="Momo">
+                        <span class="price">Rs. 80</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Steam Momo</h3>
+                        <p>Steamed dumplings served with spicy chutney.</p>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- Drink Item 1 -->
+                <div class="menu-card" data-category="drinks">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                            alt="Fruit Juice">
+                        <span class="price">Rs. 40</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Seasonal Juice</h3>
+                        <p>Freshly squeezed seasonal fruit juice.</p>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Snack Item 2 -->
+                <div class="menu-card" data-category="snacks">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                            alt="Pizza">
+                        <span class="price">Rs. 50</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Mini Pizza</h3>
+                        <p>Small pizza with cheese and toppings.</p>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2 class="section-title">Why Choose <span class="accent">Us?</span></h2>
+                <ul class="features-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Hygienic Preparation</h4>
+                            <p>We follow strict hygiene protocols in our kitchen.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-leaf"></i>
+                        <div>
+                            <h4>Fresh Ingredients</h4>
+                            <p>Locally sourced, fresh vegetables and ingredients.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <h4>Student Friendly Prices</h4>
+                            <p>Affordable meals without compromising quality.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745a30bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                    alt="Canteen Kitchen">
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Bhanudaya<span class="accent">Canteen</span></h3>
+                <p>Serving the school community with pride.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Bhanudaya School Campus</p>
+                <p><i class="fas fa-phone"></i> +977 9800000000</p>
+                <p><i class="fas fa-envelope"></i> canteen@bhanudaya.edu.np</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bhanudaya School Canteen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
